@@ -1,0 +1,5 @@
+# Local submission artifacts (regenerated at submit time)
+transcripts.tar.gz
+muse-usage.jsonl
+out/
+__pycache__/
